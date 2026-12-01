@@ -18,32 +18,36 @@ en altijd op een **telefoon**.
 
 | Code | Scenario | Bijbehorende eis |
 | --- | --- | --- |
-| T1 |  | E |
-| T2 |  | E |
-| T3 |  | E |
-| T4 |  | E |
-| T5 |  | E |
+| T1 |  "Je houdt van metal/hardcore. Zoek een aankomend concert dat nog niet uitverkocht is en check hoe laat de deur opent."| E |
+| T2 | "Je bent nog nooit in Baroeg geweest. Zoek op hoe je met het OV bij het pand komt." | E |
+| T3 | "Meld je via je telefoon aan als vrijwilliger voor achter de bar." | E |
+| T4 | "Log in als medewerker en zet het concert van aanstaande zaterdag op 'Uitverkocht'." | E |
+| T5 | "Probeer direct `/admin` of het concert-bewerkformulier te openen zonder ingelogd te zijn." | E |
 
 ---
 
 ## Testronde 1: Figma-prototype
 
-**Datum:** <!-- -->
-**Afgenomen door:** <!-- -->
+**Datum:** 26-11-2026<!-- -->
+**Afgenomen door:** Ismail <!-- -->
 
 ### Proefpersonen
 
 | # | Leeftijd / achtergrond | Apparaat | Extern? |
 | --- | --- | --- | --- |
-| P1 |  |  | ja |
-| P2 |  |  | ja |
-| P3 |  |  | ja |
+| P1 | 21 | software student | ja |
+| P2 | 18 | software student | ja |
+| P3 | 18 | software student | ja |
 
 ### Resultaten per scenario
 
 | Scenario | Geslaagd? (P1/P2/P3) | Tijd | Observaties (letterlijke quotes) |
 | --- | --- | --- | --- |
-| T1 |  |  |  |
+| T1 |  "Je houdt van metal/hardcore. Zoek een aankomend concert dat nog niet uitverkocht is en check hoe laat de deur opent." | P1 | 11.30 | Tester ziet geen locatie/tijd op concert detailpagina  |
+| T2 | | "Je bent nog nooit in Baroeg geweest. Zoek op hoe je met het OV bij het pand komt."| P2 | 11.30 | Tester ziet geen route |
+| T3 | | "Meld je via je telefoon aan als vrijwilliger voor achter de bar." | P1 | 11.45 | Tester kan geen vrijwilligers menu vinden |
+| T4 | | "Log in als medewerker en zet het concert van aanstaande zaterdag op 'Uitverkocht'."| P1 | 11.45 |  |
+| T5 | |  ||  ||  |
 
 ### Bevindingen en vervolgacties
 
