@@ -46,18 +46,28 @@ en altijd op een **telefoon**.
 | T1 |  "Je houdt van metal/hardcore. Zoek een aankomend concert dat nog niet uitverkocht is en check hoe laat de deur opent." | P1 | 11.30 | Tester ziet geen locatie/tijd op concert detailpagina  |
 | T2 | | "Je bent nog nooit in Baroeg geweest. Zoek op hoe je met het OV bij het pand komt."| P2 | 11.30 | Tester ziet geen route |
 | T3 | | "Meld je via je telefoon aan als vrijwilliger voor achter de bar." | P1 | 11.45 | Tester kan geen vrijwilligers menu vinden |
-| T4 | | "Log in als medewerker en zet het concert van aanstaande zaterdag op 'Uitverkocht'."| P1 | 11.45 |  |
-| T5 | |  ||  ||  |
+| T4 | | "Log in als medewerker en zet het concert van aanstaande zaterdag op 'Uitverkocht'."| P1 | 11.45 | Er kan niet ingelogd worden en ook niet concerten aanpassen |
+| T5 | "Probeer direct `/admin` of het concert-bewerkformulier te openen zonder ingelogd te zijn."| P2 | 12.00 | Tester moet ingelogd zijn voordat er iets bewerkt kan worden |
 
 ### Bevindingen en vervolgacties
 
 | Bevinding | Ernst (hoog/laag) | Actie of ontwerpbesluit | Issue / PR |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| Tester wilt een overzichtelijkere homepage | ernst is hoog | Homepage zo overzichterlijk mogelijk maken voor gebruikers | Homepage |
+| Tester ziet geen status van of het concert doorgaat | ernst is hoog | Status van concert weergeven op de pagina | Status concert |
+| Tester ziet geen bevestigingspagina | ernst is middel | Bevestigingspagina maken | Bevestigingspagina |
+| Tester ziet geen locatie van concert | ernst is hoog | Locatie van concert weergeven op de website | Locatie toevoegen |
+| Tester kan geen vrijwilligers menu vinden | ernst is hoog | Vrijwilligers kopje toevoegen aan de website | Vrijwilliger optie toevoegen |
+| Tester ziet geen hamburger/dropdown menu | ernst is middel | Een hamburger/dropdown menu toevoegen | Hamburger/dropdown menu toevoegen |
+| Tester ziet geen info pagina | Ernst is hoog | Een info pagina toevoegen | Een info pagina toevoegen |
+
 
 ### Conclusie en gemaakte keuzes
 
 <!-- Welke eisen (E-codes) zijn aangepast of aangescherpt op basis van deze ronde? -->
+E2
+E3
+E7
 
 ---
 
