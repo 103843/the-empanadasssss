@@ -23,9 +23,9 @@
 | 04-prototype | ... | ... |
 
 ### Bron: 05-test
-| Bron | Eis (testbaar) | Epic |
-| :--- | :--- | :--- |
-| 05-test | ... | ... |
+| 05-test | De figma design zegt niet als een concert verandered is en zegt ook geen locatie  | ConcertTickets |
+| 05-test | Inlog system voor vrijwilleger wordt het icoon verandered naar een kleine settings icontje | VrijwillergerLog|
+05-test | 
 
 ### Bron: moodboard
 | Bron | Eis (testbaar) | Epic |
